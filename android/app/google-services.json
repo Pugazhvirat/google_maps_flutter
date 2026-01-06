@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020905453566",
+    "project_id": "map-integration-d1df5",
+    "storage_bucket": "map-integration-d1df5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020905453566:android:37d085413cb277674832af",
+        "android_client_info": {
+          "package_name": "com.example.map_integration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7WpS1FEPMbJCfVjHRSzhO5JNyKJGTFM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
